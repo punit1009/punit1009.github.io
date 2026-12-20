@@ -1,0 +1,32 @@
+#sutra,#workspace{scroll-margin-top:100px;min-width:0}
+#sutra{background:linear-gradient(150deg,#20213f,#0b141f 82%)}
+#sutra small{color:#c3b7ff}
+#workspace{background:linear-gradient(150deg,#102c32,#0b141f 82%)}
+.asklab,.studio{border-radius:14px;margin:22px 0 18px;overflow:hidden;background:#080e1b;border:1px solid #344055}
+.asklab{padding:18px;background:radial-gradient(ellipse at top left,#282049,#101425 78%)}
+.labhead,.choices{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.labhead{justify-content:space-between;color:#d5ccff}
+.labhead b{font-size:1.17rem}
+.labhead span,.caption{font-size:.9rem;color:#b9c4d6}
+.choices{margin:14px 0}
+.choices button,dialog button{border:1px solid transparent;color:#c5ccdf;font-size:.9rem;padding:7px 10px}
+.choices button:hover,dialog button{border-color:#536480}
+.choices button[aria-pressed=true]{background:#76f6d4;color:#071827}
+#sutra .choices button[aria-pressed=true]{background:#d4c6ff}
+.exchange p{margin:10px 0;color:#f4f5ff}
+.exchange .question{width:fit-content;max-width:94%;margin-left:auto;background:#393359;border-radius:15px 15px 2px 15px;padding:10px 14px}
+.exchange .answer{padding:7px 0}
+.exchange b{color:#c2b5ff}
+#sutra summary{cursor:pointer;color:#c5bbff;font-size:.94rem;padding:7px 0}
+.paper{margin:8px 0;background:#fbf8ef;color:#27283a;padding:14px;border-radius:5px;font-size:.93rem;line-height:1.9}
+mark{background:#ffe589;color:#231f1a}
+.design{margin:10px 0}
+.studio .choices{margin:12px}
+.zoomshot{display:block;position:relative;overflow:hidden;width:100%;padding:0;border:0;border-radius:0;cursor:zoom-in}
+.zoomshot img{width:100%;display:block;aspect-ratio:1.89;object-fit:contain;background:#08090c}
+.zoomshot span{position:absolute;right:8px;bottom:8px;background:#071322ed;color:white;padding:3px 8px;border:1px solid #7b8794;border-radius:6px;font-size:.82rem}
+.caption{padding:12px 16px}
+#workspace dialog{width:min(94vw,1450px);padding:12px;background:#0c1622;border:1px solid #384756;border-radius:16px;color:white}
+#workspace dialog::backdrop{background:#03070ced}
+#workspace dialog img{display:block;width:100%;max-height:75vh;object-fit:contain;margin-top:10px}
+@media(max-width:520px){.asklab{padding:12px}.choices button,dialog button{font-size:.84rem;padding:6px}.studio .choices{margin:8px 4px}.cards{grid-template-columns:minmax(0,1fr)}}
