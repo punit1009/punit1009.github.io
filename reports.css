@@ -1,0 +1,27 @@
+#reporting,#bhuvan{scroll-margin-top:100px;min-width:0}
+.reportbox,.temple{background:#091322;border:1px solid #30435d;border-radius:15px;padding:16px;margin:20px 0;max-width:100%}
+.rlabel{color:#88ccff;font:12px/1.5 Consolas,monospace;letter-spacing:.06em;margin-bottom:14px}
+.reportbox label,.reportbox summary,.trace,.inputdata,.bars{font-size:.91rem}
+.reportbox select{display:block;width:100%;font:inherit;font-size:1rem;color:white;margin:6px 0 12px;padding:10px 6px;border-radius:7px;background:#18283c;border:1px solid #435773;white-space:normal}
+.reportbox .generate{width:100%;color:#051b25;background:#83ecdb;font-weight:650}
+.generate:disabled{opacity:.65;cursor:wait}
+.graph{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:18px 0}
+.graph span{padding:8px 0;font-size:clamp(.72rem,1vw,.9rem);text-align:center;border:1px solid #3a4a62;border-radius:6px;color:#b9cada;transition:background .25s}
+.graph .done{border-color:#54b2aa;color:#86edd3}
+.graph .active{background:#abc1ff;color:#081432;box-shadow:0 0 16px #88acff4d}
+.trace{display:block;color:#c2d2ef;min-height:3.3em}
+.reportbox summary{cursor:pointer;color:#86dfdf;padding-top:10px}
+.result{border-top:1px solid #344765;padding:12px 0}
+.result h3{font-size:1.1rem;line-height:1.4}
+.bars{margin:12px 0;color:#e9f9ff}
+.bars div{display:flex;justify-content:space-between}
+.bars span{display:block;margin:4px 0 9px;background:linear-gradient(90deg,#6ca9ff,#75f5d9);height:7px;border-radius:9px}
+.inputdata table{width:100%;text-align:left;font-size:.85rem}
+.inputdata td{border-top:1px solid #263852;padding:4px 0}
+.temple{background:radial-gradient(ellipse at top,#462918,#1a141a 80%);border-color:#724831;text-align:center}
+.templeart svg{display:block;width:100%;max-width:420px;margin:5px auto 16px}
+.templeart div{padding:9px 0;color:#ffe4b8;border-top:1px solid #664736;font-size:.95rem}
+.templeart span{margin:0 6px;color:#ffae56}
+.temple img{width:100%;max-height:380px;object-fit:contain;border-radius:8px}
+.temple a{color:#ffd095!important;font-size:.9rem;margin:12px 0 0!important}
+@media(max-width:480px){.reportbox{padding:10px}.graph{gap:3px}.reportbox select{font-size:.87rem}.inputdata table{font-size:.76rem}}
