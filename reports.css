@@ -18,10 +18,8 @@
 .bars span{display:block;margin:4px 0 9px;background:linear-gradient(90deg,#6ca9ff,#75f5d9);height:7px;border-radius:9px}
 .inputdata table{width:100%;text-align:left;font-size:.85rem}
 .inputdata td{border-top:1px solid #263852;padding:4px 0}
-.temple{background:radial-gradient(ellipse at top,#462918,#1a141a 80%);border-color:#724831;text-align:center}
-.templeart svg{display:block;width:100%;max-width:420px;margin:5px auto 16px}
-.templeart div{padding:9px 0;color:#ffe4b8;border-top:1px solid #664736;font-size:.95rem}
-.templeart span{margin:0 6px;color:#ffae56}
-.temple img{width:100%;max-height:380px;object-fit:contain;border-radius:8px}
-.temple a{color:#ffd095!important;font-size:.9rem;margin:12px 0 0!important}
+.temple{background:#fff;text-align:center;padding:0;overflow:hidden}
+.temple a{display:grid;justify-items:center;gap:12px;padding:18px;color:#893609!important;margin:0!important;font-weight:600}
+.temple img{width:min(100%,340px);height:auto}
+.temple a:hover span{text-decoration:underline}
 @media(max-width:480px){.reportbox{padding:10px}.graph{gap:3px}.reportbox select{font-size:.87rem}.inputdata table{font-size:.76rem}}

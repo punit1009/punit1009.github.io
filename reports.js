@@ -1,9 +1,4 @@
 (()=>{
-const photo=document.querySelector('.official');
-if(photo){
- photo.onload=()=>{photo.hidden=false;document.querySelector('.templeart').hidden=true};
- photo.referrerPolicy='no-referrer';photo.src=photo.dataset.src;
-}
 const box=document.querySelector('.reportbox');if(!box)return;
 const find=s=>box.querySelector(s),query=find('.query'),run=find('.generate'),trace=find('.trace'),result=find('.result'),steps=box.querySelectorAll('.graph span');
 const rows=[['Jan','West',42000,87],['Jan','North',35000,99],['Jan','South',29000,75],['Feb','West',49000,98],['Feb','North',41000,115],['Feb','South',38000,84],['Mar','West',56000,105],['Mar','North',47000,123],['Mar','South',51000,97]];
