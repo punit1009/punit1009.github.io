@@ -174,7 +174,7 @@ if(grid){
   if(card.id==='voice'){
    one(':scope > p',card).textContent='I tested local voice control in Chromium. The pipeline completed 27 of 30 sequences with 572 ms p95 dispatch in a controlled test using synthesized speech and a 500 ms mock delay. Windows desktop control is experimental.';
   }
-  if(card.id==='reporting')sampleReport(card);
+  if(card.id==='reporting')document.addEventListener('DOMContentLoaded',()=>sampleReport(card),{once:true});
   if(home&&ranked.includes(card))mini(card);
   engineering(card);
  });
